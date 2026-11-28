@@ -1,0 +1,23 @@
+# Arquivos de ambiente e segredos
+.env
+*.env
+
+# ADK e sessões locais
+.adk/
+
+# Python cache e bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# IDE e logs
+.vscode/
+.idea/
+*.log
