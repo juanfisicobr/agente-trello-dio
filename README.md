@@ -184,14 +184,4 @@ Resultado imediato no quadro **Dio**, com as listas **A fazer**, **Em andamento*
 
 ---
 
-## ✅ Checklist de Entrega
-
-- [x] Agente cria, lista, move e remove cards no quadro do Trello.
-- [x] O `.env` está devidamente listado no `.gitignore` (sem credenciais versionadas).
-- [x] Todos os arquivos citados no README existem e possuem conteúdo.
-- [x] Repositório público com código limpo, comentado e testado.
-- [x] Melhorias implementadas e documentadas em detalhes.
-
----
-
 Desenvolvido para fins de aprendizado e certificação no ecossistema **DIO** & **Google AI**.
